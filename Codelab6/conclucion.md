@@ -1,0 +1,5 @@
+Con base en las pruebas realizadas, YOLO-lite (YOLOv8n) es claramente la mejor opción para un proyecto en tiempo real. Este modelo no solo fue más rápido (0.30 s frente a 1.13 s de SSD300), sino que además logró detectar más objetos y con mayor variedad de clases. Su arquitectura optimizada permite procesar imágenes de manera ágil sin sacrificar tanta precisión, lo que lo hace ideal para tareas donde la velocidad y la capacidad de respuesta son fundamentales, como una webcam o un sistema de vigilancia.
+
+En contraste, SSD300-VGG16, aunque funciona bien en imágenes estáticas, es más lento y detecta menos elementos, lo que limita su utilidad en un entorno de procesamiento continuo.
+
+Por lo tanto, el modelo recomendado para aplicaciones en tiempo real es YOLO-lite por su mejor equilibrio entre velocidad, eficiencia y cantidad de detecciones.
